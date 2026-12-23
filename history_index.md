@@ -1,4 +1,5 @@
 # 歴史データ一覧
+- Nikkei225_Live_Data_2026-12-23.csv
 - Nikkei225_Live_Data_2026-12-22.csv
 - Nikkei225_Live_Data_2026-12-21.csv
 - Nikkei225_Live_Data_2026-12-20.csv
